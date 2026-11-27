@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erenatasoy00/erenatasoy00/output/contributions.svg" width="100%" alt="Animated contribution grid for the last year" />
+  <img src="https://raw.githubusercontent.com/erenatasoy00/erenatasoy00/refs/heads/output/contributions.svg" width="100%" alt="Animated contribution grid for the last year" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/erenatasoy00/erenatasoy00/output/stats.svg" width="100%" alt="Stats: contributions, streaks, monthly activity and languages" />
+  <img src="https://raw.githubusercontent.com/erenatasoy00/erenatasoy00/refs/heads/output/stats.svg" width="100%" alt="Stats: contributions, streaks, monthly activity and languages" />
 </p>
 
 <p align="center">
