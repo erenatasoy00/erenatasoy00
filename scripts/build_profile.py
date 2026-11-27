@@ -45,6 +45,7 @@ query($login: String!) {
     repositories(ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false, first: 100) {
       totalCount
       nodes {
+        name
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
           edges { size node { name } }
         }
@@ -110,6 +111,8 @@ def summarize(user):
 
     lang_bytes = {}
     for repo in user["repositories"]["nodes"]:
+        if repo["name"].lower() == user["login"].lower():
+            continue  # skip this profile repo itself
         for e in repo["languages"]["edges"]:
             lang_bytes[e["node"]["name"]] = lang_bytes.get(e["node"]["name"], 0) + e["size"]
     lang_bytes.pop("Jupyter Notebook", None)
